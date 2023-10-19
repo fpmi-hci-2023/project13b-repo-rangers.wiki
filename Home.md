@@ -3,6 +3,6 @@ The application should allow users to add projects, form teams of participants, 
 CI/CD: GitLab CI/CD
 
 # Vladimir - head of the project;
-## Make - web component developer;
-Kirill - mobile application developer;
-Lola - project tester and responsible for the API;
+# Make - web component developer;
+# Kirill - mobile application developer;
+# Lola - project tester and responsible for the API;
