@@ -6,6 +6,6 @@ CI/CD: GitLab CI/CD
 # Designing-human-machine-app
 # https://gitlab.com/Puna_Vova/designing-human-machine-app.git
 # Vladimir - head of the project;
-# Make - web component developer;
+# Max - web component developer;
 # Kirill - mobile application developer;
 # Lola - project tester and responsible for the API;
